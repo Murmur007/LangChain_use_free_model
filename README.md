@@ -1,3 +1,5 @@
+如果对你有帮助欢迎帮我点一个 star，Thanks♪(･ω･)ﾉ
+
 这是我在学习吴恩达 LangChain 时整理的代码，并且我解决了课程中使用付费 LLM 模型的办法，通过 poixe 网站使用免费 LLM 模型，代码仅在 CPU 上即可运行。\
 在 CSDN 有对应的学习知识总结：https://blog.csdn.net/qq_74321610/article/details/149933369?spm=1001.2014.3001.5502
 免费使用 LLM 的方法也在 CSDN 上有方法分享：https://blog.csdn.net/qq_74321610/article/details/149759269?spm=1001.2014.3001.5502
